@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-003548-C547-CardinalPartitionNegativeSteppingUp",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e3658ed3f7d0efd11f9e1b6301f7ef02ddede5c9800a5b12374e0d03ddfcd10b",
+      "source": {
+        "revision": "6a354b41dbd4f503e7976b71c18096a6ded1eda7",
+        "path": "README.md",
+        "sha256": "6970d696d741b401111f510ee008576a98f022e0ec358f31313610d388383b36",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal",
+          "Richard Rado"
+        ],
+        "locator": "Erdős and Hajnal (1971), section 3.1, Problem 2, printed p. 20, with the definition of Symbol I in section 3, printed p. 19. The color and target restrictions follow the reading of Komjáth (2025), Problem 2, recorded in the Erdős Problems discussion of problem 1167.",
+        "prior_credit": "Erdős, Hajnal and Rado posed the question. Erdős, Hajnal, Máté and Rado established the finite-target case and additional cases under hypotheses on the infinite targets, as summarized in Erdős Problems 1167."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does the following implication hold for every choice of $r$, $\\lambda$, $\\gamma$ and $(\\kappa_\\alpha)_{\\alpha<\\gamma}$ satisfying the assumptions below?\n\n$$2^\\lambda \\to (\\kappa_\\alpha+1)_{\\alpha<\\gamma}^{r+1}\\quad\\Longrightarrow\\quad\\lambda \\to (\\kappa_\\alpha)_{\\alpha<\\gamma}^{r}.$$",
+          "title": "The Erdős–Hajnal–Rado negative stepping-up question for cardinal partitions",
+          "value": "Formalizing the question fixes the precise hypotheses for transferring homogeneous-set guarantees from the power set to the original cardinal in infinitary Ramsey theory."
+        },
+        "zh": {
+          "statement": "对满足下列假设的任意 $r$、$\\lambda$、$\\gamma$ 和 $(\\kappa_\\alpha)_{\\alpha<\\gamma}$，以下蕴含是否成立？\n\n$$2^\\lambda \\to (\\kappa_\\alpha+1)_{\\alpha<\\gamma}^{r+1}\\quad\\Longrightarrow\\quad\\lambda \\to (\\kappa_\\alpha)_{\\alpha<\\gamma}^{r}.$$",
+          "title": "Erdős–Hajnal–Rado 的基数分拆负向升阶问题",
+          "value": "形式化可明确无穷拉姆齐理论中把齐次子集的存在性从幂集基数降至原基数所需的假设。"
+        }
+      }
+    }
+  }
 }
